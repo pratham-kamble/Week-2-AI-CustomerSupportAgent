@@ -1,0 +1,8 @@
+langchain-groq
+langchain
+langchain-community
+langchain-text-splitters
+faiss-cpu
+sentence-transformers
+python-dotenv
+
